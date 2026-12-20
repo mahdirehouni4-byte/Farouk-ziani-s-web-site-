@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Alexandria", "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #030a1c;
+    color: #f8fafc;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Deep luminous medical canvas & glow utilities */
+.clinic-bg {
+  background-color: #030a1c;
+  background-image:
+    radial-gradient(ellipse 68% 45% at 22% 14%, rgba(14, 165, 233, 0.24) 0%, rgba(14, 165, 233, 0) 65%),
+    radial-gradient(ellipse 55% 42% at 80% 24%, rgba(37, 99, 235, 0.22) 0%, rgba(37, 99, 235, 0) 65%),
+    radial-gradient(ellipse 70% 45% at 50% 70%, rgba(14, 165, 233, 0.14) 0%, rgba(3, 10, 28, 0) 70%),
+    linear-gradient(180deg, #040d24 0%, #030a1c 48%, #020817 100%);
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(10, 29, 64, 0.72) 0%, rgba(6, 19, 44, 0.84) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.08) inset,
+    0 0 28px rgba(14, 165, 233, 0.16),
+    0 18px 48px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(14px);
+}
+
+.glass-service-tile {
+  background: linear-gradient(180deg, rgba(12, 36, 78, 0.65) 0%, rgba(7, 22, 50, 0.82) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  box-shadow:
+    0 0 18px rgba(14, 165, 233, 0.1),
+    inset 0 1px 0 rgba(186, 230, 253, 0.16);
+  backdrop-filter: blur(10px);
+}
+
+.glass-service-tile:hover,
+.glass-service-tile-active {
+  background: linear-gradient(180deg, rgba(14, 48, 102, 0.84) 0%, rgba(9, 29, 66, 0.92) 100%);
+  border-color: rgba(56, 189, 248, 0.85);
+  box-shadow:
+    0 0 26px rgba(14, 165, 233, 0.32),
+    inset 0 0 18px rgba(56, 189, 248, 0.16);
+}
+
+.glow-btn-primary {
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 52%, #0369a1 100%);
+  border: 1px solid rgba(186, 230, 253, 0.72);
+  box-shadow:
+    0 0 24px rgba(14, 165, 233, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.glow-btn-primary:hover {
+  background: linear-gradient(180deg, #7dd3fc 0%, #0ea5e9 52%, #0284c7 100%);
+  box-shadow:
+    0 0 32px rgba(56, 189, 248, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.glow-row-active {
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.22) 0%, rgba(2, 132, 199, 0.12) 100%);
+  border-color: rgba(56, 189, 248, 0.88);
+  box-shadow:
+    0 0 20px rgba(14, 165, 233, 0.28),
+    inset 0 0 12px rgba(56, 189, 248, 0.14);
+}
+
+.glow-row-idle {
+  background: rgba(7, 23, 52, 0.68);
+  border-color: rgba(148, 163, 184, 0.22);
+}
+
+.glow-row-idle:hover {
+  background: rgba(12, 34, 72, 0.82);
+  border-color: rgba(56, 189, 248, 0.52);
+}
+
+.glow-text-cyan {
+  color: #38bdf8;
+  text-shadow: 0 0 24px rgba(56, 189, 248, 0.42);
+}
+
+.glow-input {
+  background: rgba(4, 14, 34, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #f8fafc;
+}
+
+.glow-input::placeholder {
+  color: rgba(148, 163, 184, 0.65);
+}
+
+.glow-input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .print-receipt {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+  .print-receipt * {
+    color: #0f172a !important;
+    text-shadow: none !important;
+  }
+}

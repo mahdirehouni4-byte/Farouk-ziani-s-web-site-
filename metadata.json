@@ -1,0 +1,6 @@
+{
+  "name": "عيادة النور لطب الأسنان",
+  "description": "عيادة النور لطب الأسنان في الجزائر العاصمة — حجز المواعيد عبر الإنترنت، الدفع بالبطاقة الذهبية، ولوحة تحكم الطبيب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
